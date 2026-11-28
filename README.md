@@ -51,10 +51,10 @@ An executive-level business intelligence Control Tower built in **Power BI** for
   * Synced cross-page slicers (`Year`, `Pillar`, `Port`, `Mode`), page navigation buttons, and a one-click **Reset** bookmark.
 
 ---
-
 ## Repository Files & How to Use
 * **Interactive Report:** Download [`Apex_Logistics_Operations_MIS_Control_Tower.pbix`](Apex_Logistics_Operations_MIS_Control_Tower.pbix) and open it in **Microsoft Power BI Desktop**. Use the top slicers (`Year`, `Pillar`, `Port`, `Mode`) to filter dynamically and switch views via the top-left navigation buttons.
 * **Static Export:** View [`Apex_Logistics_Operations_MIS_Control_Tower.pdf`](Apex_Logistics_Operations_MIS_Control_Tower.pdf) directly in your browser for a quick high-resolution walkthrough without installing Power BI.
+* **Cleaned Dataset:** Inspect [`apex_logistics_cleaned_dataset.csv`](apex_logistics_cleaned_dataset.csv) (28,200 clean shipment records × 25 columns, 2023–2026) used to power the Star Schema data model.
 
 ---
 
