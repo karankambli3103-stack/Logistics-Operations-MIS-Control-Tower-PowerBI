@@ -1,6 +1,12 @@
 # Operations MIS & Commercial Control Tower (2023–2026)
 
-An interactive, two-page **Power BI** Control Tower built for **Apex Global Logistics** (simulated enterprise portfolio) to unify commercial revenue tracking with day-to-day customs clearance, port SLA monitoring, and carrier benchmarking across **28,200 shipments**.
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Data%20Analysis%20Expressions-A3A800?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-ETL-E86C2C?style=for-the-badge)
+![Data Modeling](https://img.shields.io/badge/Data%20Modeling-Star%20Schema-004E6B?style=for-the-badge)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+An executive-level business intelligence Control Tower built in **Power BI** for **Apex Global Logistics** (simulated enterprise portfolio) to unify commercial revenue tracking, 47-month profitability trajectories, gateway port SLA monitoring, and carrier benchmarking across **28,200 shipments**.
 
 ---
 
@@ -15,7 +21,10 @@ An interactive, two-page **Power BI** Control Tower built for **Apex Global Logi
 ---
 
 ## Business Problem
-In freight forwarding and supply chain operations, top-line billing growth often masks operational leakage. Port congestion, customs clearance delays, and client duty holds trigger heavy demurrage penalties that erode operating margins. This Control Tower connects **executive financial KPIs** with **granular operational exceptions** so leadership and ops teams can act from a single view.
+* **Hidden Margin Erosion:** In freight forwarding and supply chain operations, strong top-line revenue growth often masks underlying operational leakage.
+* **Heavy Demurrage Penalties:** Port congestion, customs clearance bottlenecks, and client duty payment holds trigger avoidable detention and demurrage charges that directly reduce operating profit.
+* **Disconnected Visibility:** Commercial billing metrics and day-to-day port/carrier exceptions are typically tracked in separate reports, delaying leadership intervention.
+* **Objective:** Unify **executive financial KPIs** with **granular operational exceptions** in a single Control Tower so management and ops teams can monitor performance and resolve high-risk holds immediately.
 
 ---
 
@@ -31,7 +40,7 @@ In freight forwarding and supply chain operations, top-line billing growth often
 ---
 
 ## Technical Architecture
-* **Tools Used:** Microsoft Power BI Desktop, Power Query (M), DAX, Star Schema Data Modeling.
+* **Tools Used:** Microsoft Power BI Desktop, Power Query (M), DAX, Star Schema Data Modeling, Microsoft Excel.
 * **ETL & Data Cleaning (Power Query):**
   * Cleaned raw ERP shipment exports: removed duplicates, standardized text casing, handled null values, and normalized transport modes (`Ocean` vs. `Air`).
   * Built a Star Schema linking the cleaned fact table to a dedicated `Dim_Calendar` table for 47-month time-intelligence analysis.
@@ -43,9 +52,9 @@ In freight forwarding and supply chain operations, top-line billing growth often
 
 ---
 
-## How to Use
-1. Download the `.pbix` file from this repository (if uploaded) and open it in **Microsoft Power BI Desktop**.
-2. Use the top slicers to filter by Year, Service Pillar, Gateway Port, or Mode, and switch between pages using the top-left navigation buttons.
+## Repository Files & How to Use
+* **Interactive Report:** Download [`Apex_Logistics_Operations_MIS_Control_Tower.pbix`](Apex_Logistics_Operations_MIS_Control_Tower.pbix) and open it in **Microsoft Power BI Desktop**. Use the top slicers (`Year`, `Pillar`, `Port`, `Mode`) to filter dynamically and switch views via the top-left navigation buttons.
+* **Static Export:** View [`Apex_Logistics_Operations_MIS_Control_Tower.pdf`](Apex_Logistics_Operations_MIS_Control_Tower.pdf) directly in your browser for a quick high-resolution walkthrough without installing Power BI.
 
 ---
 
